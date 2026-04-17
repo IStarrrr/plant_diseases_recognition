@@ -1,0 +1,31 @@
+﻿# 数据集和图片文件（本地保留，不提交）
+data_set/
+datasets/
+*.jpg
+*.png
+*.jpeg
+*.gif
+*.bmp
+*.JPG
+
+# 模型文件（太大，不提交）
+*.pkl
+*.pth
+*.pt
+*.h5
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# 注意：不排除 *.py 文件！这样代码文件才能被提交
