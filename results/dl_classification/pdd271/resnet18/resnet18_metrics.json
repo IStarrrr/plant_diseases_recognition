@@ -1,0 +1,5393 @@
+{
+  "model": "resnet18",
+  "checkpoint": "results/dl_classification\\pdd271\\resnet18\\resnet18.pth",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.787783803610966,
+      "train_acc": 0.001277139208173691,
+      "val_loss": 5.628715809277648,
+      "val_acc": 0.011494252873563218
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.587362300999472,
+      "train_acc": 0.005747126436781609,
+      "val_loss": 5.51911278794095,
+      "val_acc": 0.019157088122605363
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.474735277061414,
+      "train_acc": 0.014687100893997445,
+      "val_loss": 5.442449394313768,
+      "val_acc": 0.017241379310344827
+    },
+    {
+      "epoch": 4,
+      "train_loss": 5.40007216415795,
+      "train_acc": 0.024265644955300127,
+      "val_loss": 5.378710870998573,
+      "val_acc": 0.0210727969348659
+    },
+    {
+      "epoch": 5,
+      "train_loss": 5.318903274463055,
+      "train_acc": 0.03384418901660281,
+      "val_loss": 5.313399163242501,
+      "val_acc": 0.028735632183908046
+    },
+    {
+      "epoch": 6,
+      "train_loss": 5.256834730486912,
+      "train_acc": 0.041507024265644954,
+      "val_loss": 5.243457196772783,
+      "val_acc": 0.034482758620689655
+    },
+    {
+      "epoch": 7,
+      "train_loss": 5.174585371029636,
+      "train_acc": 0.06130268199233716,
+      "val_loss": 5.189503596660278,
+      "val_acc": 0.05172413793103448
+    },
+    {
+      "epoch": 8,
+      "train_loss": 5.11066535179947,
+      "train_acc": 0.08301404853128991,
+      "val_loss": 5.123474904860573,
+      "val_acc": 0.06704980842911877
+    },
+    {
+      "epoch": 9,
+      "train_loss": 5.026306434913918,
+      "train_acc": 0.09578544061302682,
+      "val_loss": 5.067939370984775,
+      "val_acc": 0.08237547892720307
+    },
+    {
+      "epoch": 10,
+      "train_loss": 4.965088104988576,
+      "train_acc": 0.1277139208173691,
+      "val_loss": 5.00498824649387,
+      "val_acc": 0.09770114942528736
+    },
+    {
+      "epoch": 11,
+      "train_loss": 4.8950203393763205,
+      "train_acc": 0.15389527458492977,
+      "val_loss": 4.94981917750333,
+      "val_acc": 0.11494252873563218
+    },
+    {
+      "epoch": 12,
+      "train_loss": 4.823872617378089,
+      "train_acc": 0.194125159642401,
+      "val_loss": 4.890782308761187,
+      "val_acc": 0.12835249042145594
+    },
+    {
+      "epoch": 13,
+      "train_loss": 4.763167179711782,
+      "train_acc": 0.20753512132822477,
+      "val_loss": 4.840766685675844,
+      "val_acc": 0.12643678160919541
+    },
+    {
+      "epoch": 14,
+      "train_loss": 4.675363370132933,
+      "train_acc": 0.25223499361430396,
+      "val_loss": 4.788669012515481,
+      "val_acc": 0.1475095785440613
+    },
+    {
+      "epoch": 15,
+      "train_loss": 4.615217962788744,
+      "train_acc": 0.25734355044699875,
+      "val_loss": 4.7364651672684825,
+      "val_acc": 0.14559386973180077
+    },
+    {
+      "epoch": 16,
+      "train_loss": 4.5528593112073485,
+      "train_acc": 0.2777777777777778,
+      "val_loss": 4.680573160164201,
+      "val_acc": 0.17049808429118773
+    },
+    {
+      "epoch": 17,
+      "train_loss": 4.479780317723066,
+      "train_acc": 0.33588761174968074,
+      "val_loss": 4.6318443250838826,
+      "val_acc": 0.1781609195402299
+    },
+    {
+      "epoch": 18,
+      "train_loss": 4.4249854489761296,
+      "train_acc": 0.3390804597701149,
+      "val_loss": 4.58190068248588,
+      "val_acc": 0.1724137931034483
+    },
+    {
+      "epoch": 19,
+      "train_loss": 4.362207945583728,
+      "train_acc": 0.359514687100894,
+      "val_loss": 4.52549621063174,
+      "val_acc": 0.19923371647509577
+    },
+    {
+      "epoch": 20,
+      "train_loss": 4.292245008631837,
+      "train_acc": 0.388250319284802,
+      "val_loss": 4.487395551469591,
+      "val_acc": 0.19348659003831417
+    }
+  ],
+  "metrics": {
+    "train_loss": 4.206252452514181,
+    "train_acc": 0.4284802043422733,
+    "val_loss": 4.52549621063174,
+    "val_acc": 0.19923371647509577,
+    "test_loss": 4.520080975645803,
+    "test_acc": 0.20881226053639848,
+    "macro_f1": 0.16640007502076468,
+    "weighted_f1": 0.16640007502076468
+  },
+  "classification_report": {
+    "南瓜病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "南瓜白粉病": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "南瓜霜霉病": {
+      "precision": 0.16666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.25,
+      "support": 2.0
+    },
+    "叶芥菜健康": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "向日葵细菌性叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "向日葵黑斑病": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "大白菜灰斑病": {
+      "precision": 0.2857142857142857,
+      "recall": 1.0,
+      "f1-score": 0.4444444444444444,
+      "support": 2.0
+    },
+    "大白菜炭疽病": {
+      "precision": 0.125,
+      "recall": 0.5,
+      "f1-score": 0.2,
+      "support": 2.0
+    },
+    "大白菜疫病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大白菜病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大白菜白斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大白菜细菌性褐斑病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "大白菜细菌性黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大白菜缺镁病": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "大白菜药害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大白菜霜霉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大白菜黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大白菜黑腐病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆日烧病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆灰斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆灰霉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆炭疽病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆煤污病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆疫病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆细菌性斑点病": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "大豆缺氮症": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆缺镁症": {
+      "precision": 0.1111111111111111,
+      "recall": 0.5,
+      "f1-score": 0.18181818181818182,
+      "support": 2.0
+    },
+    "大豆花叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆药害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆链格孢黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆锈病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "大豆键康叶片": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "大豆除草剂药害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "大豆靶点病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "小麦叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "小麦叶绣病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "小麦壳针孢叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "小麦斑枯病": {
+      "precision": 0.2222222222222222,
+      "recall": 1.0,
+      "f1-score": 0.36363636363636365,
+      "support": 2.0
+    },
+    "小麦条纹叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "小麦条纹花叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "小麦梭条斑花叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "小麦白粉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "小麦细菌性叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "小麦花叶病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "小麦黄斑叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "山楂叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "山楂锈病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "扁豆斑点病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "扁豆病毒病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "扁豆白斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "扁豆褐斑病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "枣树锈病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "核桃黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "桃树潜隐花叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "桃树缺铁症": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "桑树健康叶": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "桑树炭疽病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "桑树煤污病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "桑树芽叶办白斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "桑树褐斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "梨树灰斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "梨树煤污病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "梨树褐斑病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "梨树锈病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "棉花健康叶": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "棉花叶烧病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "棉花炭疽病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "棉花疫病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "棉花眼斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "棉花缺钾症": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "棉花缺镁症": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "棉花茎枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "棉花角斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "棉花除草剂药害": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "棉花黄萎病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "樱桃细菌性穿孔病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "樱桃花叶病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "樱桃褐斑穿孔病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "油桃细菌性穿孔病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "烟草叶斑病": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "烟草普通花叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "烟草焦斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "烟草病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "烟草破烂叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "烟草花叶病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "烟草蛙眼病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "烟草赤星病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "烟草马铃薯Y病毒病": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "猕猴桃叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "猕猴桃灰斑病": {
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1-score": 0.5714285714285714,
+      "support": 2.0
+    },
+    "猕猴桃花叶病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "猕猴桃褐斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米健康": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "玉米圆斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米大斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米小斑病": {
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1-score": 0.2857142857142857,
+      "support": 2.0
+    },
+    "玉米弯孢菌叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米日灼病": {
+      "precision": 0.16666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.25,
+      "support": 2.0
+    },
+    "玉米根腐叶斑病": {
+      "precision": 0.125,
+      "recall": 0.5,
+      "f1-score": 0.2,
+      "support": 2.0
+    },
+    "玉米灰斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米煤污病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米病毒病": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "玉米矮花叶病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米红叶病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "玉米纹枯病": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "玉米细菌性条斑病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "玉米细菌性枯萎病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米细菌性红条病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米缺磷症": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米缺钾症": {
+      "precision": 0.18181818181818182,
+      "recall": 1.0,
+      "f1-score": 0.3076923076923077,
+      "support": 2.0
+    },
+    "玉米缺锌症": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米褐斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米遗传性条纹": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "玉米锈病": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "玉米顶腐病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "甘蓝健康": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "甘蓝药害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "甘薯冻害": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "甘薯叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "甘薯尾孢叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "甘薯病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "甘薯瘟病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "甘薯药害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "甘薯黑星病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "甜瓜健康": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "甜瓜白粉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "甜瓜霜霉病": {
+      "precision": 0.16666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.25,
+      "support": 2.0
+    },
+    "生姜卷叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "生姜炭疽病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "生姜白星病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "生姜细菌性叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "生姜花叶病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "生姜药害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "番茄叶斑病": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "番茄斑枯病": {
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1-score": 0.2857142857142857,
+      "support": 2.0
+    },
+    "番茄灰叶斑病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "紫薯健康叶": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "绿豆健株键叶": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "绿豆煤污病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "绿豆缺镁症": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "芝麻叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芝麻叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芝麻黄矮病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "花生健康叶": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "花生炭疽病": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "花生焦斑病": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "花生疮痂病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "花生白粉病": {
+      "precision": 0.2857142857142857,
+      "recall": 1.0,
+      "f1-score": 0.4444444444444444,
+      "support": 2.0
+    },
+    "花生缺磷症": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "花生缺铁症": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "花生缺镁症": {
+      "precision": 0.14285714285714285,
+      "recall": 0.5,
+      "f1-score": 0.2222222222222222,
+      "support": 2.0
+    },
+    "花生网斑病与褐斑病混合": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "花生臭氧害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "花生褐斑病": {
+      "precision": 0.125,
+      "recall": 0.5,
+      "f1-score": 0.2,
+      "support": 2.0
+    },
+    "花生锈病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "花生黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "花生黑斑病与焦斑病混合": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "花生黑斑病与网斑病混合": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芹菜健康": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芹菜叶斑病": {
+      "precision": 0.125,
+      "recall": 0.5,
+      "f1-score": 0.2,
+      "support": 2.0
+    },
+    "芹菜叶点病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芹菜斑枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芹菜斑枯病和药害混合": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芹菜细菌性叶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芹菜细菌性叶枯病": {
+      "precision": 0.16666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.25,
+      "support": 2.0
+    },
+    "芹菜药害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "芹菜黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "苹果圆斑病": {
+      "precision": 0.2222222222222222,
+      "recall": 1.0,
+      "f1-score": 0.36363636363636365,
+      "support": 2.0
+    },
+    "苹果小叶病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "苹果斑点落叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "苹果灰斑病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "苹果白粉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "苹果缺氮症": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "苹果缺磷症": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "苹果褐斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "苹果锈病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "苹果除草剂药害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "茄子健康": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "草莓叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "草莓蛇眼病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "草莓褐斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "菜豆白粉病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "菜豆细菌性疫病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "菠菜健康": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "菠菜黑斑病": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "萝卜白斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "萝卜肥害": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "萝卜黄斑叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "萝卜黑腐病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "葡萄卷叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "葡萄扇叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "葡萄除草剂危害": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "葡萄黑痘病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "葱健康": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "葱小菌核病": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "葱灰霉病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "葱疫病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "葱病毒病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "葱紫斑病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "葱霜霉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "葱黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "蓝莓健康": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "蓝莓叶斑病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "蓝莓红色环斑病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "蓝莓缺铁症": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "西葫芦白粉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "谷子健康叶片": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "谷子叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "谷子白发病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "谷子粟黑鞘病": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "谷子细菌性条斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "豇豆斑枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "豇豆灰霉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "豇豆煤污病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "豇豆皱缩病毒病": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "豇豆红斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "豇豆花叶病毒": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "豇豆锈病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "辣椒健康": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "辣椒叶枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "辣椒污霉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "辣椒疫病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "辣椒病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "辣椒白斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "辣椒白粉病": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "辣椒脐腐病": {
+      "precision": 0.2222222222222222,
+      "recall": 1.0,
+      "f1-score": 0.36363636363636365,
+      "support": 2.0
+    },
+    "辣椒褐斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "辣椒黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "韭菜肥害": {
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "香椿白粉病与锈病混合": {
+      "precision": 0.14285714285714285,
+      "recall": 0.5,
+      "f1-score": 0.2222222222222222,
+      "support": 2.0
+    },
+    "香椿细菌性褐斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "香椿褐斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "香椿锈病": {
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1-score": 0.2857142857142857,
+      "support": 2.0
+    },
+    "马铃薯健康": {
+      "precision": 0.16666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.25,
+      "support": 2.0
+    },
+    "马铃薯早疫病": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "马铃薯晚疫病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱健康叶": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱大斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱炭疽病": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "高粱煤纹病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱球腔菌叶斑病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "高粱矮花叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱紫斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱纹枯病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱细菌性条纹病": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "高粱细菌性红条病": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "高粱花叶病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱豹纹病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "高粱靶斑病": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "黄瓜健康": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "黄瓜炭疽病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "黄瓜白斑病": {
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1-score": 0.5714285714285714,
+      "support": 2.0
+    },
+    "黄瓜白粉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "黄瓜皱缩病毒病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "黄瓜细菌性角斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "黄瓜角斑病白斑病混合": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "黄瓜霜霉病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "黄瓜靶斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "黄瓜黑斑病": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "accuracy": 0.20881226053639848,
+    "macro avg": {
+      "precision": 0.16845493799516786,
+      "recall": 0.20881226053639848,
+      "f1-score": 0.16640007502076468,
+      "support": 522.0
+    },
+    "weighted avg": {
+      "precision": 0.16845493799516786,
+      "recall": 0.20881226053639848,
+      "f1-score": 0.16640007502076468,
+      "support": 522.0
+    }
+  },
+  "predictions": [
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\100\\DSC05819.JPG",
+      "true_label": "南瓜病毒病",
+      "pred_label": "香椿锈病",
+      "confidence": 0.02088010311126709,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\100\\DSC05982.JPG",
+      "true_label": "南瓜病毒病",
+      "pred_label": "南瓜霜霉病",
+      "confidence": 0.022215893492102623,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\101\\DSC03163.JPG",
+      "true_label": "南瓜白粉病",
+      "pred_label": "南瓜白粉病",
+      "confidence": 0.019413715228438377,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\101\\DSC03830.JPG",
+      "true_label": "南瓜白粉病",
+      "pred_label": "南瓜白粉病",
+      "confidence": 0.020425565540790558,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\102\\DSC00894.JPG",
+      "true_label": "南瓜霜霉病",
+      "pred_label": "南瓜霜霉病",
+      "confidence": 0.013608800247311592,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\102\\DSC06630.JPG",
+      "true_label": "南瓜霜霉病",
+      "pred_label": "黄瓜细菌性角斑病",
+      "confidence": 0.013936650939285755,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\103\\DSC06494.JPG",
+      "true_label": "叶芥菜健康",
+      "pred_label": "菠菜健康",
+      "confidence": 0.022934360429644585,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\103\\DSC06573.JPG",
+      "true_label": "叶芥菜健康",
+      "pred_label": "马铃薯健康",
+      "confidence": 0.01062812376767397,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\104\\DSC02565.JPG",
+      "true_label": "向日葵细菌性叶斑病",
+      "pred_label": "菠菜黑斑病",
+      "confidence": 0.01912614330649376,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\104\\DSC01018.JPG",
+      "true_label": "向日葵细菌性叶斑病",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.02037099003791809,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\105\\DSC02997.JPG",
+      "true_label": "向日葵黑斑病",
+      "pred_label": "向日葵黑斑病",
+      "confidence": 0.02312140353024006,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\105\\DSC03277.JPG",
+      "true_label": "向日葵黑斑病",
+      "pred_label": "小麦花叶病",
+      "confidence": 0.012188932858407497,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\106\\DSC03248.JPG",
+      "true_label": "大白菜灰斑病",
+      "pred_label": "大白菜灰斑病",
+      "confidence": 0.02728038653731346,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\106\\DSC03715.JPG",
+      "true_label": "大白菜灰斑病",
+      "pred_label": "大白菜灰斑病",
+      "confidence": 0.02824087254703045,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\107\\DSC04980.JPG",
+      "true_label": "大白菜炭疽病",
+      "pred_label": "黄瓜白斑病",
+      "confidence": 0.025099730119109154,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\107\\DSC04396.JPG",
+      "true_label": "大白菜炭疽病",
+      "pred_label": "大白菜炭疽病",
+      "confidence": 0.023279692977666855,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\108\\DSC01638.JPG",
+      "true_label": "大白菜疫病",
+      "pred_label": "猕猴桃灰斑病",
+      "confidence": 0.014179683290421963,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\108\\DSC01556.JPG",
+      "true_label": "大白菜疫病",
+      "pred_label": "大白菜炭疽病",
+      "confidence": 0.02229483053088188,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\109\\DSC01891.JPG",
+      "true_label": "大白菜病毒病",
+      "pred_label": "甜瓜霜霉病",
+      "confidence": 0.021689720451831818,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\109\\DSC04473.JPG",
+      "true_label": "大白菜病毒病",
+      "pred_label": "大白菜灰斑病",
+      "confidence": 0.017441213130950928,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\110\\DSC04684.JPG",
+      "true_label": "大白菜白斑病",
+      "pred_label": "黄瓜白斑病",
+      "confidence": 0.017063913866877556,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\110\\DSC04291.JPG",
+      "true_label": "大白菜白斑病",
+      "pred_label": "南瓜霜霉病",
+      "confidence": 0.018404416739940643,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\111\\DSC02628.JPG",
+      "true_label": "大白菜细菌性褐斑病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.01994212716817856,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\111\\DSC02606.JPG",
+      "true_label": "大白菜细菌性褐斑病",
+      "pred_label": "大白菜细菌性褐斑病",
+      "confidence": 0.01939835026860237,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\112\\DSC09464.JPG",
+      "true_label": "大白菜细菌性黑斑病",
+      "pred_label": "烟草蛙眼病",
+      "confidence": 0.01615092158317566,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\112\\DSC09039.JPG",
+      "true_label": "大白菜细菌性黑斑病",
+      "pred_label": "大白菜炭疽病",
+      "confidence": 0.015583621338009834,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\113\\DSC06179.JPG",
+      "true_label": "大白菜缺镁病",
+      "pred_label": "大白菜缺镁病",
+      "confidence": 0.029870372265577316,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\113\\DSC06532.JPG",
+      "true_label": "大白菜缺镁病",
+      "pred_label": "大白菜灰斑病",
+      "confidence": 0.03851103037595749,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\114\\DSC08228.JPG",
+      "true_label": "大白菜药害",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.011430136859416962,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\114\\DSC03661.JPG",
+      "true_label": "大白菜药害",
+      "pred_label": "菠菜黑斑病",
+      "confidence": 0.016831425949931145,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\115\\DSC08252 (2).JPG",
+      "true_label": "大白菜霜霉病",
+      "pred_label": "菠菜健康",
+      "confidence": 0.02253948338329792,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\115\\DSC07883 (2).JPG",
+      "true_label": "大白菜霜霉病",
+      "pred_label": "大白菜缺镁病",
+      "confidence": 0.026611488312482834,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\116\\DSC08329.JPG",
+      "true_label": "大白菜黑斑病",
+      "pred_label": "大白菜细菌性褐斑病",
+      "confidence": 0.018297825008630753,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\116\\DSC06765 (2).JPG",
+      "true_label": "大白菜黑斑病",
+      "pred_label": "大白菜炭疽病",
+      "confidence": 0.0120502645149827,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\117\\DSC00755.JPG",
+      "true_label": "大白菜黑腐病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.014263122342526913,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\117\\DSC03651.JPG",
+      "true_label": "大白菜黑腐病",
+      "pred_label": "猕猴桃灰斑病",
+      "confidence": 0.01660851202905178,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\118\\DSC02194.JPG",
+      "true_label": "大豆叶枯病",
+      "pred_label": "豇豆灰霉病",
+      "confidence": 0.018053138628602028,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\118\\DSC00842.JPG",
+      "true_label": "大豆叶枯病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.017464973032474518,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\119\\DSC02646.JPG",
+      "true_label": "大豆日烧病",
+      "pred_label": "豇豆煤污病",
+      "confidence": 0.018251504749059677,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\119\\DSC04423.JPG",
+      "true_label": "大豆日烧病",
+      "pred_label": "甘蓝健康",
+      "confidence": 0.019266068935394287,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\120\\DSC08255.JPG",
+      "true_label": "大豆灰斑病",
+      "pred_label": "大白菜灰斑病",
+      "confidence": 0.020688815042376518,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\120\\DSC04619.JPG",
+      "true_label": "大豆灰斑病",
+      "pred_label": "大豆锈病",
+      "confidence": 0.010449559427797794,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\121\\DSC07983.JPG",
+      "true_label": "大豆灰霉病",
+      "pred_label": "棉花叶烧病",
+      "confidence": 0.017354054376482964,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\121\\DSC06639.JPG",
+      "true_label": "大豆灰霉病",
+      "pred_label": "绿豆缺镁症",
+      "confidence": 0.015174509957432747,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\122\\DSC05306.JPG",
+      "true_label": "大豆炭疽病",
+      "pred_label": "辣椒污霉病",
+      "confidence": 0.013470593839883804,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\122\\DSC01278.JPG",
+      "true_label": "大豆炭疽病",
+      "pred_label": "香椿锈病",
+      "confidence": 0.01765020750463009,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\123\\DSC08842.JPG",
+      "true_label": "大豆煤污病",
+      "pred_label": "马铃薯早疫病",
+      "confidence": 0.018790345638990402,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\123\\DSC00688.JPG",
+      "true_label": "大豆煤污病",
+      "pred_label": "花生褐斑病",
+      "confidence": 0.011780203320086002,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\124\\DSC05136.JPG",
+      "true_label": "大豆疫病",
+      "pred_label": "萝卜白斑病",
+      "confidence": 0.014989478513598442,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\124\\DSC05209.JPG",
+      "true_label": "大豆疫病",
+      "pred_label": "玉米健康",
+      "confidence": 0.02162746712565422,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\125\\DSC08981.JPG",
+      "true_label": "大豆病毒病",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.01633536070585251,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\125\\DSC09572.JPG",
+      "true_label": "大豆病毒病",
+      "pred_label": "烟草普通花叶病",
+      "confidence": 0.013228764757514,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\126\\DSC08115.JPG",
+      "true_label": "大豆细菌性斑点病",
+      "pred_label": "大豆细菌性斑点病",
+      "confidence": 0.022642746567726135,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\126\\DSC06202.JPG",
+      "true_label": "大豆细菌性斑点病",
+      "pred_label": "大豆炭疽病",
+      "confidence": 0.014672830700874329,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\127\\DSC04771.JPG",
+      "true_label": "大豆缺氮症",
+      "pred_label": "花生缺镁症",
+      "confidence": 0.01321704313158989,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\127\\DSC04358.JPG",
+      "true_label": "大豆缺氮症",
+      "pred_label": "烟草普通花叶病",
+      "confidence": 0.013744134455919266,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\128\\DSC02958.JPG",
+      "true_label": "大豆缺镁症",
+      "pred_label": "绿豆煤污病",
+      "confidence": 0.01498714555054903,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\128\\DSC02747.JPG",
+      "true_label": "大豆缺镁症",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.01855943351984024,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\129\\DSC01628.JPG",
+      "true_label": "大豆花叶病",
+      "pred_label": "花生白粉病",
+      "confidence": 0.01666606217622757,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\129\\DSC00057.JPG",
+      "true_label": "大豆花叶病",
+      "pred_label": "花生疮痂病",
+      "confidence": 0.014401430264115334,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\130\\DSC06151.JPG",
+      "true_label": "大豆药害",
+      "pred_label": "花生健康叶",
+      "confidence": 0.021551502868533134,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\130\\DSC06110.JPG",
+      "true_label": "大豆药害",
+      "pred_label": "烟草叶斑病",
+      "confidence": 0.012682815082371235,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\131\\DSC09996.JPG",
+      "true_label": "大豆链格孢黑斑病",
+      "pred_label": "大豆灰霉病",
+      "confidence": 0.021393733099102974,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\131\\DSC00117.JPG",
+      "true_label": "大豆链格孢黑斑病",
+      "pred_label": "苹果缺磷症",
+      "confidence": 0.013811586424708366,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\132\\DSC02071.JPG",
+      "true_label": "大豆锈病",
+      "pred_label": "大豆锈病",
+      "confidence": 0.0306429173797369,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\132\\DSC02076.JPG",
+      "true_label": "大豆锈病",
+      "pred_label": "黄瓜炭疽病",
+      "confidence": 0.022984707728028297,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\133\\DSC00050.JPG",
+      "true_label": "大豆键康叶片",
+      "pred_label": "大豆键康叶片",
+      "confidence": 0.021914739161729813,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\133\\DSC09991.JPG",
+      "true_label": "大豆键康叶片",
+      "pred_label": "甘蓝健康",
+      "confidence": 0.02291911467909813,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\134\\DSC04379.JPG",
+      "true_label": "大豆除草剂药害",
+      "pred_label": "马铃薯晚疫病",
+      "confidence": 0.01715446263551712,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\134\\DSC04424.JPG",
+      "true_label": "大豆除草剂药害",
+      "pred_label": "豇豆灰霉病",
+      "confidence": 0.02300615981221199,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\136\\DSC04161.JPG",
+      "true_label": "大豆靶点病",
+      "pred_label": "大豆细菌性斑点病",
+      "confidence": 0.03152143582701683,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\136\\DSC00866.JPG",
+      "true_label": "大豆靶点病",
+      "pred_label": "豇豆皱缩病毒病",
+      "confidence": 0.019121278077363968,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\137\\DSC07502.JPG",
+      "true_label": "小麦叶枯病",
+      "pred_label": "小麦细菌性叶枯病",
+      "confidence": 0.030882492661476135,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\137\\DSC05710.JPG",
+      "true_label": "小麦叶枯病",
+      "pred_label": "花生缺镁症",
+      "confidence": 0.01984914019703865,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\138\\DSC02864.JPG",
+      "true_label": "小麦叶绣病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.03329862654209137,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\138\\DSC02939.JPG",
+      "true_label": "小麦叶绣病",
+      "pred_label": "小麦叶绣病",
+      "confidence": 0.10812672227621078,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\139\\DSC03737.JPG",
+      "true_label": "小麦壳针孢叶枯病",
+      "pred_label": "小麦黄斑叶枯病",
+      "confidence": 0.037229131907224655,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\139\\DSC00235.JPG",
+      "true_label": "小麦壳针孢叶枯病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.03845775127410889,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\140\\DSC01812.JPG",
+      "true_label": "小麦斑枯病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.04228777810931206,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\140\\DSC02030.JPG",
+      "true_label": "小麦斑枯病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.043390825390815735,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\141\\DSC08568.JPG",
+      "true_label": "小麦条纹叶枯病",
+      "pred_label": "韭菜肥害",
+      "confidence": 0.029371067881584167,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\141\\DSC08392.JPG",
+      "true_label": "小麦条纹叶枯病",
+      "pred_label": "韭菜肥害",
+      "confidence": 0.03233627602458,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\142\\DSC05330.JPG",
+      "true_label": "小麦条纹花叶病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.040346547961235046,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\142\\DSC02333.JPG",
+      "true_label": "小麦条纹花叶病",
+      "pred_label": "玉米缺锌症",
+      "confidence": 0.013892323710024357,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\143\\DSC04211.JPG",
+      "true_label": "小麦梭条斑花叶病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.09556669741868973,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\143\\DSC03753.JPG",
+      "true_label": "小麦梭条斑花叶病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.08833961933851242,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\144\\DSC02141.JPG",
+      "true_label": "小麦白粉病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.03055000863969326,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\144\\DSC01767.JPG",
+      "true_label": "小麦白粉病",
+      "pred_label": "葱霜霉病",
+      "confidence": 0.01730920560657978,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\145\\DSC06750.JPG",
+      "true_label": "小麦细菌性叶枯病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.037202294915914536,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\145\\DSC07131.JPG",
+      "true_label": "小麦细菌性叶枯病",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.01969800516963005,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\146\\IMG_20180518_164927.jpg",
+      "true_label": "小麦花叶病",
+      "pred_label": "韭菜肥害",
+      "confidence": 0.048178479075431824,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\146\\DSC04393.JPG",
+      "true_label": "小麦花叶病",
+      "pred_label": "小麦花叶病",
+      "confidence": 0.014550458639860153,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\147\\DSC00950.JPG",
+      "true_label": "小麦黄斑叶枯病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.04877161234617233,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\147\\DSC00994.JPG",
+      "true_label": "小麦黄斑叶枯病",
+      "pred_label": "小麦叶绣病",
+      "confidence": 0.0347885936498642,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\148\\DSC07310.JPG",
+      "true_label": "山楂叶斑病",
+      "pred_label": "番茄斑枯病",
+      "confidence": 0.0264305230230093,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\148\\DSC01207.JPG",
+      "true_label": "山楂叶斑病",
+      "pred_label": "玉米日灼病",
+      "confidence": 0.01894427090883255,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\149\\DSC07348.JPG",
+      "true_label": "山楂锈病",
+      "pred_label": "山楂锈病",
+      "confidence": 0.021330026909708977,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\149\\DSC08253.JPG",
+      "true_label": "山楂锈病",
+      "pred_label": "苹果灰斑病",
+      "confidence": 0.020776579156517982,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\150\\DSC09707.JPG",
+      "true_label": "扁豆斑点病",
+      "pred_label": "蓝莓缺铁症",
+      "confidence": 0.02186102420091629,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\150\\DSC09691.JPG",
+      "true_label": "扁豆斑点病",
+      "pred_label": "芝麻叶枯病",
+      "confidence": 0.024406997486948967,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\151\\DSC09515.JPG",
+      "true_label": "扁豆病毒病",
+      "pred_label": "扁豆病毒病",
+      "confidence": 0.03171708434820175,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\151\\DSC01903.JPG",
+      "true_label": "扁豆病毒病",
+      "pred_label": "南瓜白粉病",
+      "confidence": 0.022236697375774384,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\152\\DSC02007.JPG",
+      "true_label": "扁豆白斑病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.0165900606662035,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\152\\DSC01972.JPG",
+      "true_label": "扁豆白斑病",
+      "pred_label": "棉花除草剂药害",
+      "confidence": 0.013311832211911678,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\153\\DSC04505.JPG",
+      "true_label": "扁豆褐斑病",
+      "pred_label": "猕猴桃灰斑病",
+      "confidence": 0.010084266774356365,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\153\\DSC06450.JPG",
+      "true_label": "扁豆褐斑病",
+      "pred_label": "扁豆褐斑病",
+      "confidence": 0.013428963720798492,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\154\\DSC05951.JPG",
+      "true_label": "枣树锈病",
+      "pred_label": "花生缺镁症",
+      "confidence": 0.030428390949964523,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\154\\DSC05723.JPG",
+      "true_label": "枣树锈病",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.01271081529557705,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\155\\DSC09291.JPG",
+      "true_label": "核桃黑斑病",
+      "pred_label": "苹果斑点落叶病",
+      "confidence": 0.01624978333711624,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\155\\DSC09226.JPG",
+      "true_label": "核桃黑斑病",
+      "pred_label": "香椿白粉病与锈病混合",
+      "confidence": 0.02436123415827751,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\156\\DSC07528.JPG",
+      "true_label": "桃树潜隐花叶病",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.011193103156983852,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\156\\DSC03667.JPG",
+      "true_label": "桃树潜隐花叶病",
+      "pred_label": "苹果缺磷症",
+      "confidence": 0.011142965406179428,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\157\\DSC09849.JPG",
+      "true_label": "桃树缺铁症",
+      "pred_label": "生姜卷叶病",
+      "confidence": 0.017485694959759712,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\157\\DSC05611.JPG",
+      "true_label": "桃树缺铁症",
+      "pred_label": "扁豆斑点病",
+      "confidence": 0.016238396987318993,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\158\\DSC07461.JPG",
+      "true_label": "桑树健康叶",
+      "pred_label": "烟草普通花叶病",
+      "confidence": 0.024296296760439873,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\158\\DSC07453.JPG",
+      "true_label": "桑树健康叶",
+      "pred_label": "梨树煤污病",
+      "confidence": 0.0161370187997818,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\159\\DSC08548.JPG",
+      "true_label": "桑树炭疽病",
+      "pred_label": "葡萄除草剂危害",
+      "confidence": 0.0121489018201828,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\159\\DSC03983.JPG",
+      "true_label": "桑树炭疽病",
+      "pred_label": "豇豆灰霉病",
+      "confidence": 0.018081150949001312,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\160\\DSC04981.JPG",
+      "true_label": "桑树煤污病",
+      "pred_label": "烟草花叶病毒病",
+      "confidence": 0.009657091461122036,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\160\\DSC04941.JPG",
+      "true_label": "桑树煤污病",
+      "pred_label": "甘薯药害",
+      "confidence": 0.014061740599572659,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\161\\DSC05504.JPG",
+      "true_label": "桑树芽叶办白斑病",
+      "pred_label": "烟草花叶病毒病",
+      "confidence": 0.024045003578066826,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\161\\DSC03813.JPG",
+      "true_label": "桑树芽叶办白斑病",
+      "pred_label": "梨树灰斑病",
+      "confidence": 0.014548875391483307,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\162\\DSC03451.JPG",
+      "true_label": "桑树褐斑病",
+      "pred_label": "花生健康叶",
+      "confidence": 0.014121448621153831,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\162\\DSC03282.JPG",
+      "true_label": "桑树褐斑病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.013480426743626595,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\163\\DSC03144.JPG",
+      "true_label": "梨树灰斑病",
+      "pred_label": "梨树锈病",
+      "confidence": 0.018712876364588737,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\163\\DSC04867.JPG",
+      "true_label": "梨树灰斑病",
+      "pred_label": "辣椒褐斑病",
+      "confidence": 0.023060044273734093,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\164\\DSC01893.JPG",
+      "true_label": "梨树煤污病",
+      "pred_label": "梨树煤污病",
+      "confidence": 0.013694827444851398,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\164\\DSC01636.JPG",
+      "true_label": "梨树煤污病",
+      "pred_label": "花生白粉病",
+      "confidence": 0.01551127340644598,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\165\\DSC08310.JPG",
+      "true_label": "梨树褐斑病",
+      "pred_label": "梨树褐斑病",
+      "confidence": 0.016470838338136673,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\165\\DSC06622.JPG",
+      "true_label": "梨树褐斑病",
+      "pred_label": "梨树灰斑病",
+      "confidence": 0.02142597734928131,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\166\\DSC05092.JPG",
+      "true_label": "梨树锈病",
+      "pred_label": "梨树锈病",
+      "confidence": 0.026338862255215645,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\166\\DSC04993.JPG",
+      "true_label": "梨树锈病",
+      "pred_label": "南瓜白粉病",
+      "confidence": 0.032488420605659485,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\167\\DSC01837.JPG",
+      "true_label": "棉花健康叶",
+      "pred_label": "桑树煤污病",
+      "confidence": 0.027961669489741325,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\167\\DSC01765.JPG",
+      "true_label": "棉花健康叶",
+      "pred_label": "甘薯尾孢叶斑病",
+      "confidence": 0.02777504362165928,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\168\\DSC03812.JPG",
+      "true_label": "棉花叶烧病",
+      "pred_label": "甜瓜霜霉病",
+      "confidence": 0.01820504665374756,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\168\\DSC08306.JPG",
+      "true_label": "棉花叶烧病",
+      "pred_label": "苹果缺磷症",
+      "confidence": 0.04182057827711105,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\169\\DSC09079.JPG",
+      "true_label": "棉花炭疽病",
+      "pred_label": "香椿白粉病与锈病混合",
+      "confidence": 0.02695324830710888,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\169\\DSC08864.JPG",
+      "true_label": "棉花炭疽病",
+      "pred_label": "棉花炭疽病",
+      "confidence": 0.013915915042161942,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\170\\DSC03223.JPG",
+      "true_label": "棉花疫病",
+      "pred_label": "辣椒疫病",
+      "confidence": 0.017104439437389374,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\170\\DSC03140.JPG",
+      "true_label": "棉花疫病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.016110127791762352,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\171\\DSC04523.JPG",
+      "true_label": "棉花眼斑病",
+      "pred_label": "枣树锈病",
+      "confidence": 0.012273123487830162,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\171\\DSC08869.JPG",
+      "true_label": "棉花眼斑病",
+      "pred_label": "棉花疫病",
+      "confidence": 0.009509874507784843,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\172\\DSC02321.JPG",
+      "true_label": "棉花缺钾症",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.011191990226507187,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\172\\DSC06551.JPG",
+      "true_label": "棉花缺钾症",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.013783822767436504,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\173\\DSC07746.JPG",
+      "true_label": "棉花缺镁症",
+      "pred_label": "豇豆斑枯病",
+      "confidence": 0.014275908470153809,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\173\\DSC07819.JPG",
+      "true_label": "棉花缺镁症",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.016809407621622086,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\174\\DSC06051.JPG",
+      "true_label": "棉花茎枯病",
+      "pred_label": "香椿锈病",
+      "confidence": 0.020119182765483856,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\174\\DSC06084.JPG",
+      "true_label": "棉花茎枯病",
+      "pred_label": "大豆炭疽病",
+      "confidence": 0.013431143015623093,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\175\\DSC02616.JPG",
+      "true_label": "棉花角斑病",
+      "pred_label": "扁豆褐斑病",
+      "confidence": 0.017473602667450905,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\175\\DSC02345.JPG",
+      "true_label": "棉花角斑病",
+      "pred_label": "大白菜白斑病",
+      "confidence": 0.013538576662540436,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\176\\DSC03361.JPG",
+      "true_label": "棉花除草剂药害",
+      "pred_label": "棉花除草剂药害",
+      "confidence": 0.015598487108945847,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\176\\DSC03227.JPG",
+      "true_label": "棉花除草剂药害",
+      "pred_label": "棉花叶烧病",
+      "confidence": 0.014053883962333202,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\177\\DSC02376.JPG",
+      "true_label": "棉花黄萎病",
+      "pred_label": "豇豆斑枯病",
+      "confidence": 0.013249360024929047,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\177\\DSC02708(1).JPG",
+      "true_label": "棉花黄萎病",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.019137747585773468,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\178\\DSC04012.JPG",
+      "true_label": "樱桃细菌性穿孔病",
+      "pred_label": "香椿白粉病与锈病混合",
+      "confidence": 0.029041461646556854,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\178\\DSC04324.JPG",
+      "true_label": "樱桃细菌性穿孔病",
+      "pred_label": "樱桃细菌性穿孔病",
+      "confidence": 0.01621883735060692,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\179\\DSC04260.JPG",
+      "true_label": "樱桃花叶病毒病",
+      "pred_label": "烟草普通花叶病",
+      "confidence": 0.012401503510773182,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\179\\DSC02431.JPG",
+      "true_label": "樱桃花叶病毒病",
+      "pred_label": "小麦黄斑叶枯病",
+      "confidence": 0.015326623804867268,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\180\\DSC01768.JPG",
+      "true_label": "樱桃褐斑穿孔病",
+      "pred_label": "大豆细菌性斑点病",
+      "confidence": 0.01756468415260315,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\180\\DSC02004.JPG",
+      "true_label": "樱桃褐斑穿孔病",
+      "pred_label": "香椿白粉病与锈病混合",
+      "confidence": 0.04857296124100685,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\181\\DSC03270.JPG",
+      "true_label": "油桃细菌性穿孔病",
+      "pred_label": "芝麻叶枯病",
+      "confidence": 0.019964123144745827,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\181\\DSC05706.JPG",
+      "true_label": "油桃细菌性穿孔病",
+      "pred_label": "绿豆缺镁症",
+      "confidence": 0.01113303005695343,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\182\\DSC03926 (2).JPG",
+      "true_label": "烟草叶斑病",
+      "pred_label": "大豆花叶病",
+      "confidence": 0.016136158257722855,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\182\\DSC03917.JPG",
+      "true_label": "烟草叶斑病",
+      "pred_label": "烟草叶斑病",
+      "confidence": 0.025934258475899696,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\183\\DSC04994.JPG",
+      "true_label": "烟草普通花叶病",
+      "pred_label": "烟草花叶病毒病",
+      "confidence": 0.02688325196504593,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\183\\DSC05062.JPG",
+      "true_label": "烟草普通花叶病",
+      "pred_label": "烟草马铃薯Y病毒病",
+      "confidence": 0.027037667110562325,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\184\\DSC04005.JPG",
+      "true_label": "烟草焦斑病",
+      "pred_label": "大豆链格孢黑斑病",
+      "confidence": 0.014270640909671783,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\184\\DSC01021.JPG",
+      "true_label": "烟草焦斑病",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.014476845972239971,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\185\\DSC01608.JPG",
+      "true_label": "烟草病毒病",
+      "pred_label": "大白菜黑斑病",
+      "confidence": 0.026637697592377663,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\185\\DSC01623.JPG",
+      "true_label": "烟草病毒病",
+      "pred_label": "烟草叶斑病",
+      "confidence": 0.018838725984096527,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\186\\DSC04729.JPG",
+      "true_label": "烟草破烂叶斑病",
+      "pred_label": "马铃薯早疫病",
+      "confidence": 0.02782595343887806,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\186\\DSC04917.JPG",
+      "true_label": "烟草破烂叶斑病",
+      "pred_label": "菜豆白粉病",
+      "confidence": 0.011192562058568,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\187\\DSC02710.JPG",
+      "true_label": "烟草花叶病毒病",
+      "pred_label": "烟草马铃薯Y病毒病",
+      "confidence": 0.04183930903673172,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\187\\DSC07229.JPG",
+      "true_label": "烟草花叶病毒病",
+      "pred_label": "黄瓜霜霉病",
+      "confidence": 0.023466194048523903,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\188\\DSC00300.JPG",
+      "true_label": "烟草蛙眼病",
+      "pred_label": "大豆炭疽病",
+      "confidence": 0.032256849110126495,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\188\\DSC00625.JPG",
+      "true_label": "烟草蛙眼病",
+      "pred_label": "烟草蛙眼病",
+      "confidence": 0.025385048240423203,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\189\\DSC00129.JPG",
+      "true_label": "烟草赤星病",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.018764294683933258,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\189\\DSC00819.JPG",
+      "true_label": "烟草赤星病",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.017196137458086014,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\190\\DSC00442.JPG",
+      "true_label": "烟草马铃薯Y病毒病",
+      "pred_label": "烟草马铃薯Y病毒病",
+      "confidence": 0.025040671229362488,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\190\\DSC00450.JPG",
+      "true_label": "烟草马铃薯Y病毒病",
+      "pred_label": "扁豆白斑病",
+      "confidence": 0.014040115289390087,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\191\\DSC06146.JPG",
+      "true_label": "猕猴桃叶斑病",
+      "pred_label": "苹果除草剂药害",
+      "confidence": 0.017917202785611153,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\191\\DSC06221.JPG",
+      "true_label": "猕猴桃叶斑病",
+      "pred_label": "苹果锈病",
+      "confidence": 0.018859917297959328,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\192\\DSC05118.JPG",
+      "true_label": "猕猴桃灰斑病",
+      "pred_label": "猕猴桃灰斑病",
+      "confidence": 0.024875985458493233,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\192\\DSC05266.JPG",
+      "true_label": "猕猴桃灰斑病",
+      "pred_label": "猕猴桃灰斑病",
+      "confidence": 0.030076270923018456,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\193\\DSC00933.JPG",
+      "true_label": "猕猴桃花叶病毒病",
+      "pred_label": "桑树炭疽病",
+      "confidence": 0.014380061067640781,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\193\\DSC03222.JPG",
+      "true_label": "猕猴桃花叶病毒病",
+      "pred_label": "苹果褐斑病",
+      "confidence": 0.016038794070482254,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\194\\DSC08032.JPG",
+      "true_label": "猕猴桃褐斑病",
+      "pred_label": "甜瓜霜霉病",
+      "confidence": 0.015332251787185669,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\194\\DSC08017.JPG",
+      "true_label": "猕猴桃褐斑病",
+      "pred_label": "豇豆锈病",
+      "confidence": 0.02655848115682602,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\195\\DSC05486.JPG",
+      "true_label": "玉米健康",
+      "pred_label": "玉米顶腐病",
+      "confidence": 0.03953754901885986,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\195\\DSC05710 (2).JPG",
+      "true_label": "玉米健康",
+      "pred_label": "玉米健康",
+      "confidence": 0.059850774705410004,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\196\\DSC05371.JPG",
+      "true_label": "玉米圆斑病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.016061820089817047,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\196\\DSC07012.JPG",
+      "true_label": "玉米圆斑病",
+      "pred_label": "苹果斑点落叶病",
+      "confidence": 0.020356712862849236,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\197\\DSC05988.JPG",
+      "true_label": "玉米大斑病",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.01889398880302906,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\197\\DSC07946.JPG",
+      "true_label": "玉米大斑病",
+      "pred_label": "玉米矮花叶病毒病",
+      "confidence": 0.02160695753991604,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\198\\DSC00069.JPG",
+      "true_label": "玉米小斑病",
+      "pred_label": "玉米小斑病",
+      "confidence": 0.03222549706697464,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\198\\DSC01540.JPG",
+      "true_label": "玉米小斑病",
+      "pred_label": "玉米灰斑病",
+      "confidence": 0.04012366756796837,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\199\\DSC00759.JPG",
+      "true_label": "玉米弯孢菌叶斑病",
+      "pred_label": "玉米遗传性条纹",
+      "confidence": 0.02190455049276352,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\199\\DSC00902.JPG",
+      "true_label": "玉米弯孢菌叶斑病",
+      "pred_label": "玉米日灼病",
+      "confidence": 0.015396907925605774,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\200\\DSC07053.JPG",
+      "true_label": "玉米日灼病",
+      "pred_label": "韭菜肥害",
+      "confidence": 0.022768085822463036,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\200\\DSC07245.JPG",
+      "true_label": "玉米日灼病",
+      "pred_label": "玉米日灼病",
+      "confidence": 0.044737499207258224,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\201\\DSC03468.JPG",
+      "true_label": "玉米根腐叶斑病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.020224569365382195,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\201\\DSC03105.JPG",
+      "true_label": "玉米根腐叶斑病",
+      "pred_label": "玉米根腐叶斑病",
+      "confidence": 0.04629036411643028,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\202\\DSC06793.JPG",
+      "true_label": "玉米灰斑病",
+      "pred_label": "高粱炭疽病",
+      "confidence": 0.012732047587633133,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\202\\DSC06049.JPG",
+      "true_label": "玉米灰斑病",
+      "pred_label": "玉米顶腐病",
+      "confidence": 0.01953146420419216,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\203\\DSC05132.JPG",
+      "true_label": "玉米煤污病",
+      "pred_label": "玉米纹枯病",
+      "confidence": 0.023031039163470268,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\203\\DSC05061.JPG",
+      "true_label": "玉米煤污病",
+      "pred_label": "玉米小斑病",
+      "confidence": 0.013760620728135109,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\204\\DSC04125.JPG",
+      "true_label": "玉米病毒病",
+      "pred_label": "玉米病毒病",
+      "confidence": 0.02266712859272957,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\204\\DSC07078.JPG",
+      "true_label": "玉米病毒病",
+      "pred_label": "玉米病毒病",
+      "confidence": 0.02139280177652836,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\205\\DSC07638.JPG",
+      "true_label": "玉米矮花叶病毒病",
+      "pred_label": "玉米顶腐病",
+      "confidence": 0.02688387781381607,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\205\\DSC02847.JPG",
+      "true_label": "玉米矮花叶病毒病",
+      "pred_label": "生姜细菌性叶斑病",
+      "confidence": 0.0237286314368248,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\206\\DSC09430.JPG",
+      "true_label": "玉米红叶病",
+      "pred_label": "玉米红叶病",
+      "confidence": 0.02323976531624794,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\206\\DSC08279.JPG",
+      "true_label": "玉米红叶病",
+      "pred_label": "玉米锈病",
+      "confidence": 0.02028120495378971,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\207\\DSC01083.JPG",
+      "true_label": "玉米纹枯病",
+      "pred_label": "玉米纹枯病",
+      "confidence": 0.0375911146402359,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\207\\DSC01064.JPG",
+      "true_label": "玉米纹枯病",
+      "pred_label": "辣椒污霉病",
+      "confidence": 0.014712095260620117,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\208\\DSC05071.JPG",
+      "true_label": "玉米细菌性条斑病",
+      "pred_label": "玉米锈病",
+      "confidence": 0.02001519687473774,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\208\\DSC05263.JPG",
+      "true_label": "玉米细菌性条斑病",
+      "pred_label": "玉米细菌性条斑病",
+      "confidence": 0.04764802008867264,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\209\\DSC09772.JPG",
+      "true_label": "玉米细菌性枯萎病",
+      "pred_label": "玉米日灼病",
+      "confidence": 0.02347150444984436,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\209\\DSC09581.JPG",
+      "true_label": "玉米细菌性枯萎病",
+      "pred_label": "玉米日灼病",
+      "confidence": 0.022869562730193138,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\210\\DSC08916.JPG",
+      "true_label": "玉米细菌性红条病",
+      "pred_label": "玉米灰斑病",
+      "confidence": 0.04711155965924263,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\210\\DSC09005.JPG",
+      "true_label": "玉米细菌性红条病",
+      "pred_label": "玉米小斑病",
+      "confidence": 0.017382657155394554,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\211\\DSC04247.JPG",
+      "true_label": "玉米缺磷症",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.04942921921610832,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\211\\DSC04312.JPG",
+      "true_label": "玉米缺磷症",
+      "pred_label": "大白菜疫病",
+      "confidence": 0.022203808650374413,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\212\\DSC01911.JPG",
+      "true_label": "玉米缺钾症",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.049940723925828934,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\212\\DSC01431.JPG",
+      "true_label": "玉米缺钾症",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.04542933776974678,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\213\\DSC02814.JPG",
+      "true_label": "玉米缺锌症",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.06246594712138176,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\213\\DSC00761.JPG",
+      "true_label": "玉米缺锌症",
+      "pred_label": "玉米细菌性条斑病",
+      "confidence": 0.022161005064845085,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\214\\DSC01602.JPG",
+      "true_label": "玉米褐斑病",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.01425673346966505,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\214\\DSC01454.JPG",
+      "true_label": "玉米褐斑病",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.013281267136335373,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\215\\DSC07790.JPG",
+      "true_label": "玉米遗传性条纹",
+      "pred_label": "玉米细菌性红条病",
+      "confidence": 0.014848612248897552,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\215\\DSC07710.JPG",
+      "true_label": "玉米遗传性条纹",
+      "pred_label": "玉米细菌性红条病",
+      "confidence": 0.044723447412252426,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\216\\DSC07687.JPG",
+      "true_label": "玉米锈病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.024872079491615295,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\216\\DSC09153.JPG",
+      "true_label": "玉米锈病",
+      "pred_label": "玉米锈病",
+      "confidence": 0.020231083035469055,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\217\\DSC04836.JPG",
+      "true_label": "玉米顶腐病",
+      "pred_label": "葱疫病",
+      "confidence": 0.01951039768755436,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\217\\DSC05119.JPG",
+      "true_label": "玉米顶腐病",
+      "pred_label": "向日葵黑斑病",
+      "confidence": 0.01869024708867073,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\218\\DSC02196.JPG",
+      "true_label": "甘蓝健康",
+      "pred_label": "甘蓝健康",
+      "confidence": 0.029366983100771904,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\218\\DSC02041.JPG",
+      "true_label": "甘蓝健康",
+      "pred_label": "甘蓝健康",
+      "confidence": 0.02536918967962265,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\219\\DSC03749.JPG",
+      "true_label": "甘蓝药害",
+      "pred_label": "黄瓜炭疽病",
+      "confidence": 0.015309859998524189,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\219\\DSC07793.JPG",
+      "true_label": "甘蓝药害",
+      "pred_label": "大豆药害",
+      "confidence": 0.015918105840682983,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\221\\DSC06619.JPG",
+      "true_label": "甘薯冻害",
+      "pred_label": "花生褐斑病",
+      "confidence": 0.014998666942119598,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\221\\DSC09917.JPG",
+      "true_label": "甘薯冻害",
+      "pred_label": "甘薯冻害",
+      "confidence": 0.02662855200469494,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\222\\DSC06867.JPG",
+      "true_label": "甘薯叶斑病",
+      "pred_label": "棉花缺镁症",
+      "confidence": 0.029842780902981758,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\222\\DSC07109.JPG",
+      "true_label": "甘薯叶斑病",
+      "pred_label": "花生焦斑病",
+      "confidence": 0.012684036046266556,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\223\\DSC03409.JPG",
+      "true_label": "甘薯尾孢叶斑病",
+      "pred_label": "大豆细菌性斑点病",
+      "confidence": 0.016491524875164032,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\223\\DSC00812.JPG",
+      "true_label": "甘薯尾孢叶斑病",
+      "pred_label": "甘薯黑星病",
+      "confidence": 0.015538682229816914,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\225\\DSC06874.JPG",
+      "true_label": "甘薯病毒病",
+      "pred_label": "马铃薯早疫病",
+      "confidence": 0.013020994141697884,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\225\\DSC07262.JPG",
+      "true_label": "甘薯病毒病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.015835335478186607,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\226\\DSC01324.JPG",
+      "true_label": "甘薯瘟病",
+      "pred_label": "豇豆皱缩病毒病",
+      "confidence": 0.017629066482186317,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\226\\DSC08538.JPG",
+      "true_label": "甘薯瘟病",
+      "pred_label": "绿豆煤污病",
+      "confidence": 0.03321884572505951,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\228\\DSC02169.JPG",
+      "true_label": "甘薯药害",
+      "pred_label": "辣椒污霉病",
+      "confidence": 0.016206858679652214,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\228\\DSC07212.JPG",
+      "true_label": "甘薯药害",
+      "pred_label": "茄子健康",
+      "confidence": 0.015631308779120445,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\229\\DSC07868.JPG",
+      "true_label": "甘薯黑星病",
+      "pred_label": "甘薯黑星病",
+      "confidence": 0.012739177793264389,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\229\\DSC08184.JPG",
+      "true_label": "甘薯黑星病",
+      "pred_label": "花生褐斑病",
+      "confidence": 0.022723183035850525,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\230\\IMG20180529174451.jpg",
+      "true_label": "甜瓜健康",
+      "pred_label": "甜瓜健康",
+      "confidence": 0.01758226938545704,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\230\\IMG20180529162534.jpg",
+      "true_label": "甜瓜健康",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.039695315062999725,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\231\\DSC02671.JPG",
+      "true_label": "甜瓜白粉病",
+      "pred_label": "番茄叶斑病",
+      "confidence": 0.014948049560189247,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\231\\DSC02642.JPG",
+      "true_label": "甜瓜白粉病",
+      "pred_label": "甘薯病毒病",
+      "confidence": 0.016373543068766594,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\232\\DSC03900.JPG",
+      "true_label": "甜瓜霜霉病",
+      "pred_label": "南瓜霜霉病",
+      "confidence": 0.018933380022644997,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\232\\IMG20180531182302.jpg",
+      "true_label": "甜瓜霜霉病",
+      "pred_label": "甜瓜霜霉病",
+      "confidence": 0.019171977415680885,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\233\\DSC05749.JPG",
+      "true_label": "生姜卷叶病",
+      "pred_label": "韭菜肥害",
+      "confidence": 0.043695513159036636,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\233\\DSC05813.JPG",
+      "true_label": "生姜卷叶病",
+      "pred_label": "小麦壳针孢叶枯病",
+      "confidence": 0.014001416973769665,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\234\\DSC00992.JPG",
+      "true_label": "生姜炭疽病",
+      "pred_label": "花生炭疽病",
+      "confidence": 0.01209020335227251,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\234\\DSC04231.JPG",
+      "true_label": "生姜炭疽病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.013383823446929455,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\235\\IMG_20180709_103858.jpg",
+      "true_label": "生姜白星病",
+      "pred_label": "生姜白星病",
+      "confidence": 0.02392422780394554,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\235\\IMG_20180709_105337.jpg",
+      "true_label": "生姜白星病",
+      "pred_label": "玉米圆斑病",
+      "confidence": 0.02016781084239483,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\236\\DSC09627.JPG",
+      "true_label": "生姜细菌性叶斑病",
+      "pred_label": "生姜卷叶病",
+      "confidence": 0.025666290894150734,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\236\\DSC07109.JPG",
+      "true_label": "生姜细菌性叶斑病",
+      "pred_label": "韭菜肥害",
+      "confidence": 0.023355690762400627,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\237\\DSC05937.JPG",
+      "true_label": "生姜花叶病毒病",
+      "pred_label": "玉米根腐叶斑病",
+      "confidence": 0.0367044098675251,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\237\\DSC06079.JPG",
+      "true_label": "生姜花叶病毒病",
+      "pred_label": "生姜药害",
+      "confidence": 0.02914818935096264,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\238\\DSC06590.JPG",
+      "true_label": "生姜药害",
+      "pred_label": "玉米矮花叶病毒病",
+      "confidence": 0.017431579530239105,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\238\\DSC06383.JPG",
+      "true_label": "生姜药害",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.03529691696166992,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\239\\IMG_20180604_132714.jpg",
+      "true_label": "番茄叶斑病",
+      "pred_label": "番茄叶斑病",
+      "confidence": 0.03569759801030159,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\239\\115.jpg",
+      "true_label": "番茄叶斑病",
+      "pred_label": "生姜炭疽病",
+      "confidence": 0.02197618968784809,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\240\\DSC00638.JPG",
+      "true_label": "番茄斑枯病",
+      "pred_label": "苹果褐斑病",
+      "confidence": 0.020393377169966698,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\240\\DSC01016.JPG",
+      "true_label": "番茄斑枯病",
+      "pred_label": "番茄斑枯病",
+      "confidence": 0.022224174812436104,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\241\\DSC03518.JPG",
+      "true_label": "番茄灰叶斑病",
+      "pred_label": "番茄灰叶斑病",
+      "confidence": 0.07051961869001389,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\241\\DSC03109.JPG",
+      "true_label": "番茄灰叶斑病",
+      "pred_label": "小麦斑枯病",
+      "confidence": 0.038550958037376404,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\242\\DSC03366.JPG",
+      "true_label": "紫薯健康叶",
+      "pred_label": "小麦白粉病",
+      "confidence": 0.01529908087104559,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\242\\DSC04029.JPG",
+      "true_label": "紫薯健康叶",
+      "pred_label": "辣椒健康",
+      "confidence": 0.03172283247113228,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\243\\DSC03930.JPG",
+      "true_label": "绿豆健株键叶",
+      "pred_label": "南瓜霜霉病",
+      "confidence": 0.016416581347584724,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\243\\DSC03979.JPG",
+      "true_label": "绿豆健株键叶",
+      "pred_label": "大豆药害",
+      "confidence": 0.0243095550686121,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\244\\DSC00498.JPG",
+      "true_label": "绿豆煤污病",
+      "pred_label": "花生黑斑病与网斑病混合",
+      "confidence": 0.01348189264535904,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\244\\DSC00710.JPG",
+      "true_label": "绿豆煤污病",
+      "pred_label": "豇豆煤污病",
+      "confidence": 0.016292868182063103,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\245\\DSC06673.JPG",
+      "true_label": "绿豆缺镁症",
+      "pred_label": "绿豆缺镁症",
+      "confidence": 0.023220892995595932,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\245\\DSC06650.JPG",
+      "true_label": "绿豆缺镁症",
+      "pred_label": "绿豆缺镁症",
+      "confidence": 0.017883047461509705,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\247\\DSC03617.JPG",
+      "true_label": "芝麻叶斑病",
+      "pred_label": "甜瓜霜霉病",
+      "confidence": 0.023786842823028564,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\247\\DSC03971.JPG",
+      "true_label": "芝麻叶斑病",
+      "pred_label": "大白菜炭疽病",
+      "confidence": 0.012447221204638481,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\248\\DSC06209.JPG",
+      "true_label": "芝麻叶枯病",
+      "pred_label": "辣椒黑斑病",
+      "confidence": 0.013714668340981007,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\248\\DSC07558.JPG",
+      "true_label": "芝麻叶枯病",
+      "pred_label": "花生褐斑病",
+      "confidence": 0.012074117548763752,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\249\\DSC00947.JPG",
+      "true_label": "芝麻黄矮病毒病",
+      "pred_label": "芹菜叶斑病",
+      "confidence": 0.024175073951482773,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\249\\DSC00782.JPG",
+      "true_label": "芝麻黄矮病毒病",
+      "pred_label": "芹菜叶斑病",
+      "confidence": 0.02154606021940708,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\250\\DSC02926.JPG",
+      "true_label": "花生健康叶",
+      "pred_label": "花生疮痂病",
+      "confidence": 0.03147066757082939,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\250\\DSC02910.JPG",
+      "true_label": "花生健康叶",
+      "pred_label": "花生健康叶",
+      "confidence": 0.045870617032051086,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\251\\DSC02313.JPG",
+      "true_label": "花生炭疽病",
+      "pred_label": "花生焦斑病",
+      "confidence": 0.015749912708997726,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\251\\DSC00426.JPG",
+      "true_label": "花生炭疽病",
+      "pred_label": "花生炭疽病",
+      "confidence": 0.0176010113209486,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\252\\DSC00264.JPG",
+      "true_label": "花生焦斑病",
+      "pred_label": "芹菜黑斑病",
+      "confidence": 0.028936471790075302,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\252\\DSC00256.JPG",
+      "true_label": "花生焦斑病",
+      "pred_label": "花生焦斑病",
+      "confidence": 0.01497255265712738,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\253\\DSC05161.JPG",
+      "true_label": "花生疮痂病",
+      "pred_label": "玉米大斑病",
+      "confidence": 0.01627243682742119,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\253\\DSC04944.JPG",
+      "true_label": "花生疮痂病",
+      "pred_label": "花生臭氧害",
+      "confidence": 0.02944006212055683,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\254\\DSC05637.JPG",
+      "true_label": "花生白粉病",
+      "pred_label": "花生白粉病",
+      "confidence": 0.015390963293612003,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\254\\DSC05664.JPG",
+      "true_label": "花生白粉病",
+      "pred_label": "花生白粉病",
+      "confidence": 0.03487076237797737,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\255\\DSC07862.JPG",
+      "true_label": "花生缺磷症",
+      "pred_label": "花生疮痂病",
+      "confidence": 0.01738722436130047,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\255\\DSC02547.JPG",
+      "true_label": "花生缺磷症",
+      "pred_label": "花生缺铁症",
+      "confidence": 0.018988298252224922,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\256\\DSC09148.JPG",
+      "true_label": "花生缺铁症",
+      "pred_label": "马铃薯健康",
+      "confidence": 0.01940089464187622,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\256\\DSC09424.JPG",
+      "true_label": "花生缺铁症",
+      "pred_label": "花生缺铁症",
+      "confidence": 0.04206079989671707,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\257\\DSC02603.JPG",
+      "true_label": "花生缺镁症",
+      "pred_label": "花生健康叶",
+      "confidence": 0.015957308933138847,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\257\\DSC02502.JPG",
+      "true_label": "花生缺镁症",
+      "pred_label": "花生缺镁症",
+      "confidence": 0.027273034676909447,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\258\\DSC05011.JPG",
+      "true_label": "花生网斑病与褐斑病混合",
+      "pred_label": "花生黑斑病与网斑病混合",
+      "confidence": 0.015209711156785488,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\258\\DSC04947.JPG",
+      "true_label": "花生网斑病与褐斑病混合",
+      "pred_label": "花生黑斑病与网斑病混合",
+      "confidence": 0.012303675524890423,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\259\\DSC02703.JPG",
+      "true_label": "花生臭氧害",
+      "pred_label": "花生白粉病",
+      "confidence": 0.020736966282129288,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\259\\DSC01281.JPG",
+      "true_label": "花生臭氧害",
+      "pred_label": "花生黑斑病与焦斑病混合",
+      "confidence": 0.020519718527793884,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\260\\DSC07550.JPG",
+      "true_label": "花生褐斑病",
+      "pred_label": "花生褐斑病",
+      "confidence": 0.01805027574300766,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\260\\DSC07544.JPG",
+      "true_label": "花生褐斑病",
+      "pred_label": "花生炭疽病",
+      "confidence": 0.02493114583194256,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\261\\DSC03164.JPG",
+      "true_label": "花生锈病",
+      "pred_label": "花生缺镁症",
+      "confidence": 0.031409867107868195,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\261\\DSC02811.JPG",
+      "true_label": "花生锈病",
+      "pred_label": "花生缺镁症",
+      "confidence": 0.01760658249258995,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\262\\DSC00757.JPG",
+      "true_label": "花生黑斑病",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.022222666069865227,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\262\\DSC06458.JPG",
+      "true_label": "花生黑斑病",
+      "pred_label": "花生黑斑病与焦斑病混合",
+      "confidence": 0.011383915320038795,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\263\\DSC05307.JPG",
+      "true_label": "花生黑斑病与焦斑病混合",
+      "pred_label": "辣椒白粉病",
+      "confidence": 0.01259690336883068,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\263\\DSC03495.JPG",
+      "true_label": "花生黑斑病与焦斑病混合",
+      "pred_label": "花生黑斑病与焦斑病混合",
+      "confidence": 0.025289421901106834,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\264\\DSC05217.JPG",
+      "true_label": "花生黑斑病与网斑病混合",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.014075198210775852,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\264\\DSC02942.JPG",
+      "true_label": "花生黑斑病与网斑病混合",
+      "pred_label": "花生臭氧害",
+      "confidence": 0.01786259561777115,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\265\\DSC05194.JPG",
+      "true_label": "芹菜健康",
+      "pred_label": "玉米日灼病",
+      "confidence": 0.01917485147714615,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\265\\DSC04467.JPG",
+      "true_label": "芹菜健康",
+      "pred_label": "芹菜叶斑病",
+      "confidence": 0.018373755738139153,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\266\\DSC04939.JPG",
+      "true_label": "芹菜叶斑病",
+      "pred_label": "芹菜药害",
+      "confidence": 0.016503173857927322,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\266\\DSC04062.JPG",
+      "true_label": "芹菜叶斑病",
+      "pred_label": "芹菜叶斑病",
+      "confidence": 0.04060077667236328,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\267\\DSC08318.JPG",
+      "true_label": "芹菜叶点病",
+      "pred_label": "芹菜细菌性叶枯病",
+      "confidence": 0.024266494438052177,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\267\\DSC08490.JPG",
+      "true_label": "芹菜叶点病",
+      "pred_label": "芹菜细菌性叶枯病",
+      "confidence": 0.02240043506026268,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\268\\DSC01581.JPG",
+      "true_label": "芹菜斑枯病",
+      "pred_label": "芹菜叶斑病",
+      "confidence": 0.033602192997932434,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\268\\DSC03028.JPG",
+      "true_label": "芹菜斑枯病",
+      "pred_label": "芹菜叶斑病",
+      "confidence": 0.03018134832382202,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\269\\DSC01146.JPG",
+      "true_label": "芹菜斑枯病和药害混合",
+      "pred_label": "芹菜药害",
+      "confidence": 0.0235906969755888,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\269\\DSC01514.JPG",
+      "true_label": "芹菜斑枯病和药害混合",
+      "pred_label": "芹菜叶斑病",
+      "confidence": 0.011225077323615551,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\270\\DSC08463.JPG",
+      "true_label": "芹菜细菌性叶斑病",
+      "pred_label": "甜瓜霜霉病",
+      "confidence": 0.01812586560845375,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\270\\DSC01634.JPG",
+      "true_label": "芹菜细菌性叶斑病",
+      "pred_label": "葡萄黑痘病",
+      "confidence": 0.01611577719449997,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\271\\DSC03892.JPG",
+      "true_label": "芹菜细菌性叶枯病",
+      "pred_label": "芹菜细菌性叶枯病",
+      "confidence": 0.0227833054959774,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\271\\DSC03933.JPG",
+      "true_label": "芹菜细菌性叶枯病",
+      "pred_label": "草莓叶枯病",
+      "confidence": 0.016551608219742775,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\272\\DSC07553.JPG",
+      "true_label": "芹菜药害",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.012689863331615925,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\272\\DSC03508.JPG",
+      "true_label": "芹菜药害",
+      "pred_label": "苹果斑点落叶病",
+      "confidence": 0.014838656410574913,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\273\\DSC07535.JPG",
+      "true_label": "芹菜黑斑病",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.01771603524684906,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\273\\DSC08964.JPG",
+      "true_label": "芹菜黑斑病",
+      "pred_label": "生姜药害",
+      "confidence": 0.015340612269937992,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\274\\DSC08943.JPG",
+      "true_label": "苹果圆斑病",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.018605167046189308,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\274\\DSC08847.JPG",
+      "true_label": "苹果圆斑病",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.030682053416967392,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\275\\DSC08169.JPG",
+      "true_label": "苹果小叶病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.011780808679759502,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\275\\DSC09153.JPG",
+      "true_label": "苹果小叶病",
+      "pred_label": "苹果小叶病",
+      "confidence": 0.021639417856931686,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\276\\DSC00831.JPG",
+      "true_label": "苹果斑点落叶病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.016850074753165245,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\276\\DSC07385.JPG",
+      "true_label": "苹果斑点落叶病",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.027762219309806824,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\277\\DSC08460.JPG",
+      "true_label": "苹果灰斑病",
+      "pred_label": "苹果灰斑病",
+      "confidence": 0.04735780134797096,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\277\\DSC08103.JPG",
+      "true_label": "苹果灰斑病",
+      "pred_label": "南瓜白粉病",
+      "confidence": 0.019559074193239212,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\278\\DSC05403.JPG",
+      "true_label": "苹果白粉病",
+      "pred_label": "苹果斑点落叶病",
+      "confidence": 0.0180493276566267,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\278\\DSC05374.JPG",
+      "true_label": "苹果白粉病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.01691967062652111,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\279\\DSC00056.JPG",
+      "true_label": "苹果缺氮症",
+      "pred_label": "苹果缺氮症",
+      "confidence": 0.019446633756160736,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\279\\DSC09988.JPG",
+      "true_label": "苹果缺氮症",
+      "pred_label": "甘蓝药害",
+      "confidence": 0.014870313927531242,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\280\\DSC07816.JPG",
+      "true_label": "苹果缺磷症",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.03612246364355087,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\280\\DSC08327.JPG",
+      "true_label": "苹果缺磷症",
+      "pred_label": "梨树灰斑病",
+      "confidence": 0.020290713757276535,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\281\\DSC00055.JPG",
+      "true_label": "苹果褐斑病",
+      "pred_label": "大白菜炭疽病",
+      "confidence": 0.015337682329118252,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\281\\DSC00101.JPG",
+      "true_label": "苹果褐斑病",
+      "pred_label": "苹果斑点落叶病",
+      "confidence": 0.0208352692425251,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\282\\DSC04689.JPG",
+      "true_label": "苹果锈病",
+      "pred_label": "辣椒健康",
+      "confidence": 0.013270889408886433,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\282\\DSC03588.JPG",
+      "true_label": "苹果锈病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.011767123825848103,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\283\\DSC01311.JPG",
+      "true_label": "苹果除草剂药害",
+      "pred_label": "苹果缺磷症",
+      "confidence": 0.019302846863865852,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\283\\DSC06117.JPG",
+      "true_label": "苹果除草剂药害",
+      "pred_label": "甘薯药害",
+      "confidence": 0.013595908880233765,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\284\\IMG20180605082013_8.jpg",
+      "true_label": "茄子健康",
+      "pred_label": "茄子健康",
+      "confidence": 0.05837329104542732,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\284\\IMG20180605082310_4.jpg",
+      "true_label": "茄子健康",
+      "pred_label": "茄子健康",
+      "confidence": 0.0587984062731266,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\285\\DSC02109 (2).JPG",
+      "true_label": "草莓叶枯病",
+      "pred_label": "芝麻叶斑病",
+      "confidence": 0.013955888338387012,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\285\\DSC01940.JPG",
+      "true_label": "草莓叶枯病",
+      "pred_label": "马铃薯健康",
+      "confidence": 0.023630738258361816,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\286\\DSC01974.JPG",
+      "true_label": "草莓蛇眼病",
+      "pred_label": "番茄叶斑病",
+      "confidence": 0.016578808426856995,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\286\\DSC02100.JPG",
+      "true_label": "草莓蛇眼病",
+      "pred_label": "南瓜白粉病",
+      "confidence": 0.017007214948534966,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\287\\DSC07294.JPG",
+      "true_label": "草莓褐斑病",
+      "pred_label": "大豆药害",
+      "confidence": 0.01591951958835125,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\287\\DSC09549.JPG",
+      "true_label": "草莓褐斑病",
+      "pred_label": "烟草焦斑病",
+      "confidence": 0.01670501008629799,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\288\\DSC00297.JPG",
+      "true_label": "菜豆白粉病",
+      "pred_label": "苹果斑点落叶病",
+      "confidence": 0.027247944846749306,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\288\\DSC00533.JPG",
+      "true_label": "菜豆白粉病",
+      "pred_label": "菜豆白粉病",
+      "confidence": 0.01863226108253002,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\289\\DSC03254.JPG",
+      "true_label": "菜豆细菌性疫病",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.015213371254503727,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\289\\DSC03343.JPG",
+      "true_label": "菜豆细菌性疫病",
+      "pred_label": "棉花叶烧病",
+      "confidence": 0.01953139342367649,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\290\\DSC01897.JPG",
+      "true_label": "菠菜健康",
+      "pred_label": "菠菜健康",
+      "confidence": 0.03336678072810173,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\290\\DSC01705.JPG",
+      "true_label": "菠菜健康",
+      "pred_label": "大白菜灰斑病",
+      "confidence": 0.017408102750778198,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\291\\DSC07311.JPG",
+      "true_label": "菠菜黑斑病",
+      "pred_label": "甘薯冻害",
+      "confidence": 0.01830337941646576,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\291\\DSC01114.JPG",
+      "true_label": "菠菜黑斑病",
+      "pred_label": "菠菜黑斑病",
+      "confidence": 0.016084713861346245,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\292\\DSC06294.JPG",
+      "true_label": "萝卜白斑病",
+      "pred_label": "芹菜叶斑病",
+      "confidence": 0.0480203740298748,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\292\\DSC00809.JPG",
+      "true_label": "萝卜白斑病",
+      "pred_label": "大白菜炭疽病",
+      "confidence": 0.025323649868369102,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\294\\DSC00551.JPG",
+      "true_label": "萝卜肥害",
+      "pred_label": "花生白粉病",
+      "confidence": 0.01512874010950327,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\294\\DSC00578.JPG",
+      "true_label": "萝卜肥害",
+      "pred_label": "花生缺镁症",
+      "confidence": 0.01489168405532837,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\296\\DSC06174.JPG",
+      "true_label": "萝卜黄斑叶枯病",
+      "pred_label": "大白菜缺镁病",
+      "confidence": 0.012161090038716793,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\296\\DSC06089.JPG",
+      "true_label": "萝卜黄斑叶枯病",
+      "pred_label": "豇豆煤污病",
+      "confidence": 0.01326365303248167,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\298\\DSC06933.JPG",
+      "true_label": "萝卜黑腐病",
+      "pred_label": "大豆炭疽病",
+      "confidence": 0.016767922788858414,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\298\\DSC06912.JPG",
+      "true_label": "萝卜黑腐病",
+      "pred_label": "叶芥菜健康",
+      "confidence": 0.015194902196526527,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\299\\DSC03602.JPG",
+      "true_label": "葡萄卷叶病",
+      "pred_label": "苹果除草剂药害",
+      "confidence": 0.020887812599539757,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\299\\DSC02045.JPG",
+      "true_label": "葡萄卷叶病",
+      "pred_label": "番茄斑枯病",
+      "confidence": 0.01665635220706463,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\300\\DSC02404.JPG",
+      "true_label": "葡萄扇叶病",
+      "pred_label": "大白菜白斑病",
+      "confidence": 0.012195808812975883,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\300\\DSC09922.JPG",
+      "true_label": "葡萄扇叶病",
+      "pred_label": "黄瓜角斑病白斑病混合",
+      "confidence": 0.023169660940766335,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\301\\DSC03160.JPG",
+      "true_label": "葡萄除草剂危害",
+      "pred_label": "葡萄除草剂危害",
+      "confidence": 0.022242996841669083,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\301\\9bd5a0.jpg",
+      "true_label": "葡萄除草剂危害",
+      "pred_label": "玉米根腐叶斑病",
+      "confidence": 0.01695709116756916,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\302\\DSC00142.JPG",
+      "true_label": "葡萄黑痘病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.028578465804457664,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\302\\DSC05705.JPG",
+      "true_label": "葡萄黑痘病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.036442361772060394,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\303\\IMG_20180621_100541.jpg",
+      "true_label": "葱健康",
+      "pred_label": "生姜药害",
+      "confidence": 0.04818788915872574,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\303\\IMG_20180621_093416.jpg",
+      "true_label": "葱健康",
+      "pred_label": "葱健康",
+      "confidence": 0.026453897356987,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\304\\DSC00799.JPG",
+      "true_label": "葱小菌核病",
+      "pred_label": "葱小菌核病",
+      "confidence": 0.048963889479637146,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\304\\DSC00965.JPG",
+      "true_label": "葱小菌核病",
+      "pred_label": "葱小菌核病",
+      "confidence": 0.04113367572426796,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\305\\DSC01281.JPG",
+      "true_label": "葱灰霉病",
+      "pred_label": "高粱紫斑病",
+      "confidence": 0.0125547144562006,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\305\\DSC01519.JPG",
+      "true_label": "葱灰霉病",
+      "pred_label": "葱灰霉病",
+      "confidence": 0.019447756931185722,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\306\\DSC08774.JPG",
+      "true_label": "葱疫病",
+      "pred_label": "小麦条纹叶枯病",
+      "confidence": 0.017461275681853294,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\306\\DSC08750.JPG",
+      "true_label": "葱疫病",
+      "pred_label": "玉米根腐叶斑病",
+      "confidence": 0.02443479374051094,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\307\\DSC03753.JPG",
+      "true_label": "葱病毒病",
+      "pred_label": "葱病毒病",
+      "confidence": 0.01765085756778717,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\307\\DSC09825.JPG",
+      "true_label": "葱病毒病",
+      "pred_label": "芹菜细菌性叶枯病",
+      "confidence": 0.02152189426124096,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\308\\DSC01410.JPG",
+      "true_label": "葱紫斑病",
+      "pred_label": "葱紫斑病",
+      "confidence": 0.037433162331581116,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\308\\DSC02421.JPG",
+      "true_label": "葱紫斑病",
+      "pred_label": "葱小菌核病",
+      "confidence": 0.0881456658244133,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\309\\DSC08635.JPG",
+      "true_label": "葱霜霉病",
+      "pred_label": "花生白粉病",
+      "confidence": 0.013479182496666908,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\309\\DSC08863.JPG",
+      "true_label": "葱霜霉病",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.016059188172221184,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\310\\DSC03788.JPG",
+      "true_label": "葱黑斑病",
+      "pred_label": "葱健康",
+      "confidence": 0.02784229815006256,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\310\\DSC08774.JPG",
+      "true_label": "葱黑斑病",
+      "pred_label": "玉米圆斑病",
+      "confidence": 0.02475867234170437,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\311\\DSC07999.JPG",
+      "true_label": "蓝莓健康",
+      "pred_label": "苹果缺氮症",
+      "confidence": 0.013464823365211487,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\311\\DSC07941.JPG",
+      "true_label": "蓝莓健康",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.01143552828580141,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\312\\DSC07041.JPG",
+      "true_label": "蓝莓叶斑病",
+      "pred_label": "油桃细菌性穿孔病",
+      "confidence": 0.02323763072490692,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\312\\DSC06664.JPG",
+      "true_label": "蓝莓叶斑病",
+      "pred_label": "蓝莓叶斑病",
+      "confidence": 0.020128976553678513,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\313\\DSC01519.JPG",
+      "true_label": "蓝莓红色环斑病毒病",
+      "pred_label": "辣椒白粉病",
+      "confidence": 0.01546358410269022,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\313\\DSC01499.JPG",
+      "true_label": "蓝莓红色环斑病毒病",
+      "pred_label": "紫薯健康叶",
+      "confidence": 0.01972348429262638,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\314\\DSC07122.JPG",
+      "true_label": "蓝莓缺铁症",
+      "pred_label": "蓝莓缺铁症",
+      "confidence": 0.014416205696761608,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\314\\DSC03278.JPG",
+      "true_label": "蓝莓缺铁症",
+      "pred_label": "马铃薯健康",
+      "confidence": 0.014558288268744946,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\315\\DSC03613.JPG",
+      "true_label": "西葫芦白粉病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.014745420776307583,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\315\\DSC03498.JPG",
+      "true_label": "西葫芦白粉病",
+      "pred_label": "烟草破烂叶斑病",
+      "confidence": 0.016863644123077393,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\316\\DSC03851.JPG",
+      "true_label": "谷子健康叶片",
+      "pred_label": "谷子白发病",
+      "confidence": 0.025446690618991852,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\316\\DSC09386.JPG",
+      "true_label": "谷子健康叶片",
+      "pred_label": "谷子健康叶片",
+      "confidence": 0.025685416534543037,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\317\\DSC09602.JPG",
+      "true_label": "谷子叶枯病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.043121688067913055,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\317\\DSC09311.JPG",
+      "true_label": "谷子叶枯病",
+      "pred_label": "小麦黄斑叶枯病",
+      "confidence": 0.01234420109540224,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\318\\DSC01005.JPG",
+      "true_label": "谷子白发病",
+      "pred_label": "玉米遗传性条纹",
+      "confidence": 0.014803634025156498,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\318\\DSC00891.JPG",
+      "true_label": "谷子白发病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.020624659955501556,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\319\\DSC06919.JPG",
+      "true_label": "谷子粟黑鞘病",
+      "pred_label": "高粱纹枯病",
+      "confidence": 0.012148553505539894,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\319\\DSC06872.JPG",
+      "true_label": "谷子粟黑鞘病",
+      "pred_label": "谷子粟黑鞘病",
+      "confidence": 0.025720572099089622,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\320\\DSC09033.JPG",
+      "true_label": "谷子细菌性条斑病",
+      "pred_label": "玉米小斑病",
+      "confidence": 0.01688099279999733,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\320\\DSC08553.JPG",
+      "true_label": "谷子细菌性条斑病",
+      "pred_label": "高粱炭疽病",
+      "confidence": 0.02303527668118477,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\321\\DSC07850.JPG",
+      "true_label": "豇豆斑枯病",
+      "pred_label": "芹菜黑斑病",
+      "confidence": 0.015966948121786118,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\321\\DSC03272.JPG",
+      "true_label": "豇豆斑枯病",
+      "pred_label": "大白菜炭疽病",
+      "confidence": 0.01652270369231701,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\322\\DSC09433.JPG",
+      "true_label": "豇豆灰霉病",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.0173648614436388,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\322\\DSC02694.JPG",
+      "true_label": "豇豆灰霉病",
+      "pred_label": "菠菜健康",
+      "confidence": 0.018990779295563698,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\323\\DSC04975.JPG",
+      "true_label": "豇豆煤污病",
+      "pred_label": "豇豆红斑病",
+      "confidence": 0.01791965961456299,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\323\\DSC05110.JPG",
+      "true_label": "豇豆煤污病",
+      "pred_label": "小麦黄斑叶枯病",
+      "confidence": 0.014451482333242893,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\324\\DSC01777.JPG",
+      "true_label": "豇豆皱缩病毒病",
+      "pred_label": "豇豆皱缩病毒病",
+      "confidence": 0.014089728705585003,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\324\\DSC06604.JPG",
+      "true_label": "豇豆皱缩病毒病",
+      "pred_label": "豇豆皱缩病毒病",
+      "confidence": 0.020538657903671265,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\325\\DSC00455.JPG",
+      "true_label": "豇豆红斑病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.01795739121735096,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\325\\DSC00422.JPG",
+      "true_label": "豇豆红斑病",
+      "pred_label": "大豆药害",
+      "confidence": 0.01346553023904562,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\326\\DSC08122.JPG",
+      "true_label": "豇豆花叶病毒",
+      "pred_label": "豇豆花叶病毒",
+      "confidence": 0.01726818084716797,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\326\\DSC08881.JPG",
+      "true_label": "豇豆花叶病毒",
+      "pred_label": "大白菜灰斑病",
+      "confidence": 0.01789124682545662,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\327\\DSC00241.JPG",
+      "true_label": "豇豆锈病",
+      "pred_label": "高粱紫斑病",
+      "confidence": 0.013991259969770908,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\327\\DSC08251.JPG",
+      "true_label": "豇豆锈病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.01833028346300125,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\328\\IMG20180602170327.jpg",
+      "true_label": "辣椒健康",
+      "pred_label": "黄瓜炭疽病",
+      "confidence": 0.014166060835123062,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\328\\IMG20180602164332.jpg",
+      "true_label": "辣椒健康",
+      "pred_label": "辣椒健康",
+      "confidence": 0.030298365280032158,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\329\\DSC02261.JPG",
+      "true_label": "辣椒叶枯病",
+      "pred_label": "苹果斑点落叶病",
+      "confidence": 0.016966858878731728,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\329\\DSC02193.JPG",
+      "true_label": "辣椒叶枯病",
+      "pred_label": "枣树锈病",
+      "confidence": 0.01764470525085926,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\330\\DSC06220.JPG",
+      "true_label": "辣椒污霉病",
+      "pred_label": "芝麻叶枯病",
+      "confidence": 0.02802623063325882,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\330\\DSC09828.JPG",
+      "true_label": "辣椒污霉病",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.01710386574268341,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\331\\DSC09995.JPG",
+      "true_label": "辣椒疫病",
+      "pred_label": "辣椒污霉病",
+      "confidence": 0.02076886035501957,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\331\\DSC06331.JPG",
+      "true_label": "辣椒疫病",
+      "pred_label": "番茄斑枯病",
+      "confidence": 0.015827633440494537,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\332\\DSC08690.JPG",
+      "true_label": "辣椒病毒病",
+      "pred_label": "猕猴桃花叶病毒病",
+      "confidence": 0.024799689650535583,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\332\\DSC04495.JPG",
+      "true_label": "辣椒病毒病",
+      "pred_label": "豇豆斑枯病",
+      "confidence": 0.012214073911309242,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\333\\DSC04633.JPG",
+      "true_label": "辣椒白斑病",
+      "pred_label": "樱桃花叶病毒病",
+      "confidence": 0.011760275810956955,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\333\\DSC04707.JPG",
+      "true_label": "辣椒白斑病",
+      "pred_label": "枣树锈病",
+      "confidence": 0.016284819692373276,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\334\\DSC09627.JPG",
+      "true_label": "辣椒白粉病",
+      "pred_label": "辣椒白粉病",
+      "confidence": 0.017495032399892807,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\334\\DSC09514.JPG",
+      "true_label": "辣椒白粉病",
+      "pred_label": "大豆缺镁症",
+      "confidence": 0.0237935408949852,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\335\\DSC03390.JPG",
+      "true_label": "辣椒脐腐病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.040569473057985306,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\335\\DSC03369.JPG",
+      "true_label": "辣椒脐腐病",
+      "pred_label": "辣椒脐腐病",
+      "confidence": 0.09747755527496338,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\336\\DSC09458.JPG",
+      "true_label": "辣椒褐斑病",
+      "pred_label": "玉米顶腐病",
+      "confidence": 0.014882219024002552,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\336\\DSC02254.JPG",
+      "true_label": "辣椒褐斑病",
+      "pred_label": "谷子白发病",
+      "confidence": 0.014430792070925236,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\337\\DSC01485.JPG",
+      "true_label": "辣椒黑斑病",
+      "pred_label": "芹菜细菌性叶枯病",
+      "confidence": 0.017765428870916367,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\337\\DSC01563.JPG",
+      "true_label": "辣椒黑斑病",
+      "pred_label": "生姜白星病",
+      "confidence": 0.011151541024446487,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\340\\DSC03584.JPG",
+      "true_label": "韭菜肥害",
+      "pred_label": "韭菜肥害",
+      "confidence": 0.07941561937332153,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\340\\DSC03994.JPG",
+      "true_label": "韭菜肥害",
+      "pred_label": "韭菜肥害",
+      "confidence": 0.2024972289800644,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\341\\DSC02674.JPG",
+      "true_label": "香椿白粉病与锈病混合",
+      "pred_label": "香椿白粉病与锈病混合",
+      "confidence": 0.027868526056408882,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\341\\DSC02374.JPG",
+      "true_label": "香椿白粉病与锈病混合",
+      "pred_label": "花生褐斑病",
+      "confidence": 0.02299053966999054,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\342\\DSC04431.JPG",
+      "true_label": "香椿细菌性褐斑病",
+      "pred_label": "猕猴桃叶斑病",
+      "confidence": 0.02109820395708084,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\342\\DSC08011.JPG",
+      "true_label": "香椿细菌性褐斑病",
+      "pred_label": "香椿锈病",
+      "confidence": 0.02171061933040619,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\343\\DSC00113.JPG",
+      "true_label": "香椿褐斑病",
+      "pred_label": "香椿白粉病与锈病混合",
+      "confidence": 0.03399644047021866,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\343\\DSC00833.JPG",
+      "true_label": "香椿褐斑病",
+      "pred_label": "苹果缺磷症",
+      "confidence": 0.013692757114768028,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\344\\DSC09378.JPG",
+      "true_label": "香椿锈病",
+      "pred_label": "香椿锈病",
+      "confidence": 0.056492649018764496,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\344\\DSC08456.JPG",
+      "true_label": "香椿锈病",
+      "pred_label": "香椿白粉病与锈病混合",
+      "confidence": 0.06081496551632881,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\345\\DSC08528.JPG",
+      "true_label": "马铃薯健康",
+      "pred_label": "玉米缺钾症",
+      "confidence": 0.030224377289414406,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\345\\DSC08512.JPG",
+      "true_label": "马铃薯健康",
+      "pred_label": "马铃薯健康",
+      "confidence": 0.022708207368850708,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\346\\DSC09781.JPG",
+      "true_label": "马铃薯早疫病",
+      "pred_label": "豇豆斑枯病",
+      "confidence": 0.013563509099185467,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\346\\DSC09693.JPG",
+      "true_label": "马铃薯早疫病",
+      "pred_label": "马铃薯早疫病",
+      "confidence": 0.01400101836770773,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\347\\DSC09164.JPG",
+      "true_label": "马铃薯晚疫病",
+      "pred_label": "大白菜缺镁病",
+      "confidence": 0.016299402341246605,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\347\\DSC09205.JPG",
+      "true_label": "马铃薯晚疫病",
+      "pred_label": "马铃薯健康",
+      "confidence": 0.025599025189876556,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\348\\DSC01439.JPG",
+      "true_label": "高粱健康叶",
+      "pred_label": "玉米健康",
+      "confidence": 0.025643426924943924,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\348\\DSC04785.JPG",
+      "true_label": "高粱健康叶",
+      "pred_label": "玉米顶腐病",
+      "confidence": 0.021702582016587257,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\349\\DSC01778.JPG",
+      "true_label": "高粱大斑病",
+      "pred_label": "谷子粟黑鞘病",
+      "confidence": 0.022266903892159462,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\349\\DSC01766.JPG",
+      "true_label": "高粱大斑病",
+      "pred_label": "玉米锈病",
+      "confidence": 0.020360277965664864,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\350\\DSC03919.JPG",
+      "true_label": "高粱炭疽病",
+      "pred_label": "玉米纹枯病",
+      "confidence": 0.016873227432370186,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\350\\DSC04847.JPG",
+      "true_label": "高粱炭疽病",
+      "pred_label": "高粱炭疽病",
+      "confidence": 0.023276153951883316,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\351\\DSC02046.JPG",
+      "true_label": "高粱煤纹病",
+      "pred_label": "向日葵黑斑病",
+      "confidence": 0.029414338991045952,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\351\\DSC01889.JPG",
+      "true_label": "高粱煤纹病",
+      "pred_label": "高粱炭疽病",
+      "confidence": 0.01562790758907795,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\352\\DSC05231.JPG",
+      "true_label": "高粱球腔菌叶斑病",
+      "pred_label": "高粱球腔菌叶斑病",
+      "confidence": 0.024755937978625298,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\352\\DSC07941.JPG",
+      "true_label": "高粱球腔菌叶斑病",
+      "pred_label": "花生褐斑病",
+      "confidence": 0.017327655106782913,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\353\\DSC04576.JPG",
+      "true_label": "高粱矮花叶病",
+      "pred_label": "玉米根腐叶斑病",
+      "confidence": 0.021303614601492882,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\353\\DSC04870.JPG",
+      "true_label": "高粱矮花叶病",
+      "pred_label": "小麦叶枯病",
+      "confidence": 0.03551635891199112,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\354\\DSC01672.JPG",
+      "true_label": "高粱紫斑病",
+      "pred_label": "玉米遗传性条纹",
+      "confidence": 0.045758120715618134,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\354\\DSC01638.JPG",
+      "true_label": "高粱紫斑病",
+      "pred_label": "玉米根腐叶斑病",
+      "confidence": 0.026127737015485764,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\355\\DSC09529.JPG",
+      "true_label": "高粱纹枯病",
+      "pred_label": "玉米小斑病",
+      "confidence": 0.04144062101840973,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\355\\DSC01026.JPG",
+      "true_label": "高粱纹枯病",
+      "pred_label": "小麦壳针孢叶枯病",
+      "confidence": 0.03045341931283474,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\356\\DSC04613.JPG",
+      "true_label": "高粱细菌性条纹病",
+      "pred_label": "高粱细菌性条纹病",
+      "confidence": 0.0333123654127121,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\356\\DSC04578.JPG",
+      "true_label": "高粱细菌性条纹病",
+      "pred_label": "高粱细菌性条纹病",
+      "confidence": 0.031785998493433,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\357\\DSC02194.JPG",
+      "true_label": "高粱细菌性红条病",
+      "pred_label": "高粱细菌性红条病",
+      "confidence": 0.021239787340164185,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\357\\DSC00298.JPG",
+      "true_label": "高粱细菌性红条病",
+      "pred_label": "高粱细菌性红条病",
+      "confidence": 0.021640338003635406,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\358\\DSC04715.JPG",
+      "true_label": "高粱花叶病",
+      "pred_label": "小麦壳针孢叶枯病",
+      "confidence": 0.034657564014196396,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\358\\DSC01109.JPG",
+      "true_label": "高粱花叶病",
+      "pred_label": "生姜药害",
+      "confidence": 0.07064954191446304,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\359\\DSC04176.JPG",
+      "true_label": "高粱豹纹病",
+      "pred_label": "玉米根腐叶斑病",
+      "confidence": 0.02207152545452118,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\359\\DSC04048.JPG",
+      "true_label": "高粱豹纹病",
+      "pred_label": "高粱细菌性条纹病",
+      "confidence": 0.02020552195608616,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\360\\DSC00563.JPG",
+      "true_label": "高粱靶斑病",
+      "pred_label": "高粱靶斑病",
+      "confidence": 0.014420954510569572,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\360\\DSC02525.JPG",
+      "true_label": "高粱靶斑病",
+      "pred_label": "扁豆病毒病",
+      "confidence": 0.016052329912781715,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\361\\DSC07874.JPG",
+      "true_label": "黄瓜健康",
+      "pred_label": "烟草破烂叶斑病",
+      "confidence": 0.01637590304017067,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\361\\DSC07964.JPG",
+      "true_label": "黄瓜健康",
+      "pred_label": "大豆灰斑病",
+      "confidence": 0.009588631801307201,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\362\\DSC03309.JPG",
+      "true_label": "黄瓜炭疽病",
+      "pred_label": "紫薯健康叶",
+      "confidence": 0.021420318633317947,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\362\\DSC00143.JPG",
+      "true_label": "黄瓜炭疽病",
+      "pred_label": "番茄叶斑病",
+      "confidence": 0.027465419843792915,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\363\\DSC01690.JPG",
+      "true_label": "黄瓜白斑病",
+      "pred_label": "黄瓜白斑病",
+      "confidence": 0.02075248211622238,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\363\\DSC01372.JPG",
+      "true_label": "黄瓜白斑病",
+      "pred_label": "黄瓜白斑病",
+      "confidence": 0.02028646692633629,
+      "correct": 1
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\364\\DSC02975.JPG",
+      "true_label": "黄瓜白粉病",
+      "pred_label": "生姜卷叶病",
+      "confidence": 0.013903479091823101,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\364\\DSC02958.JPG",
+      "true_label": "黄瓜白粉病",
+      "pred_label": "玉米根腐叶斑病",
+      "confidence": 0.024218900129199028,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\365\\DSC04387.JPG",
+      "true_label": "黄瓜皱缩病毒病",
+      "pred_label": "苹果斑点落叶病",
+      "confidence": 0.013219776563346386,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\365\\DSC03626.JPG",
+      "true_label": "黄瓜皱缩病毒病",
+      "pred_label": "南瓜霜霉病",
+      "confidence": 0.03263014927506447,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\366\\DSC02540.JPG",
+      "true_label": "黄瓜细菌性角斑病",
+      "pred_label": "棉花叶烧病",
+      "confidence": 0.023042066022753716,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\366\\DSC02588.JPG",
+      "true_label": "黄瓜细菌性角斑病",
+      "pred_label": "苹果圆斑病",
+      "confidence": 0.02913525328040123,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\367\\DSC00172.JPG",
+      "true_label": "黄瓜角斑病白斑病混合",
+      "pred_label": "茄子健康",
+      "confidence": 0.018352976068854332,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\367\\DSC00341.JPG",
+      "true_label": "黄瓜角斑病白斑病混合",
+      "pred_label": "番茄斑枯病",
+      "confidence": 0.011811190284788609,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\368\\DSC03240.JPG",
+      "true_label": "黄瓜霜霉病",
+      "pred_label": "烟草花叶病毒病",
+      "confidence": 0.016251394525170326,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\368\\DSC02052.JPG",
+      "true_label": "黄瓜霜霉病",
+      "pred_label": "葡萄除草剂危害",
+      "confidence": 0.013369475491344929,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\369\\DSC02110.JPG",
+      "true_label": "黄瓜靶斑病",
+      "pred_label": "黄瓜健康",
+      "confidence": 0.014999615959823132,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\369\\DSC01688.JPG",
+      "true_label": "黄瓜靶斑病",
+      "pred_label": "芹菜细菌性叶枯病",
+      "confidence": 0.01770785264670849,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\370\\DSC01512.JPG",
+      "true_label": "黄瓜黑斑病",
+      "pred_label": "黄瓜白斑病",
+      "confidence": 0.01695140451192856,
+      "correct": 0
+    },
+    {
+      "path": "e:\\VScode_Project\\plant_recongnition\\plant_diseases_recognition\\data_set\\PDD271\\Sample\\370\\DSC00453.JPG",
+      "true_label": "黄瓜黑斑病",
+      "pred_label": "花生褐斑病",
+      "confidence": 0.015174644999206066,
+      "correct": 0
+    }
+  ]
+}
